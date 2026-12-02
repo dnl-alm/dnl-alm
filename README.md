@@ -13,8 +13,7 @@
 
 ### Sobre mim
 
-Desenvolvedor com foco em backend, criando
-sistemas eficientes, escaláveis e bem estruturados.
+Desenvolvedor de Software, sempre estudando e resolvendo problemas.
 
 ---
 
