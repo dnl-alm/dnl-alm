@@ -13,7 +13,8 @@
 
 ### Sobre mim
 
-Desenvolvedor com foco em backend, sempre estudando e resolvendo problemas através da tecnologia.
+Desenvolvedor com foco em backend.  
+Sempre estudando e resolvendo problemas através da tecnologia.
 
 ---
 
@@ -24,6 +25,7 @@ Desenvolvedor com foco em backend, sempre estudando e resolvendo problemas atrav
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,typescript,react&theme=dark" />
 </p>
 
+---
 
 ### Projetos em destaque
 
