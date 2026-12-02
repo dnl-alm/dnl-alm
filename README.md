@@ -25,10 +25,10 @@ Desenvolvedor com foco em backend, sempre estudando e resolvendo problemas atrav
 </p>
 
 
-## Projetos em destaque
+### Projetos em destaque
 
 
-### [SobraBem](https://github.com/dnl-alm/SobraBem)
+#### [SobraBem](https://github.com/dnl-alm/SobraBem)
 
 API REST que conecta estabelecimentos com excedentes alimentares a ONGs e famílias, permitindo a publicação de doações, reservas de alimentos e controle de retiradas.
 
@@ -37,12 +37,12 @@ API REST que conecta estabelecimentos com excedentes alimentares a ONGs e famíl
 **Tecnologias:** Java 21 · Spring Boot · Spring AI · Oracle Database · RabbitMQ · Docker Compose
 
 
-### [Storage Controller](https://github.com/dnl-alm/Storage-Controller)
+#### [Storage Controller](https://github.com/dnl-alm/Storage-Controller)
 API REST para gerenciamento e monitoramento de recursos operacionais distribuídos entre bases e setores.
 
 **Tecnologias:** Java · Spring Boot · Oracle Database · Docker
 
-### [MyBudgets](https://github.com/dnl-alm/MyBudgets)
+#### [MyBudgets](https://github.com/dnl-alm/MyBudgets)
 Aplicação fullstack para controle financeiro pessoal, gerenciamento de categorias, orçamentos mensais e dashboards.
 
 **Tecnologias:** Java · Spring Boot · React · TypeScript · MySQL · Docker Compose
