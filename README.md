@@ -1,7 +1,7 @@
 <h1 align="center">Daniel Almeida</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Desenvolvedor+de+Software;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FFC222&center=true&vCenter=true&width=500&lines=Desenvolvedor+de+Software;" alt="Typing SVG" />
 </p>
 
 <p align="center">
